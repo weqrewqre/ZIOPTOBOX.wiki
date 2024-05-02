@@ -1,0 +1,4 @@
+A challenging visual puzzle application designed to exercise and test your observation and reaction speed!
+When starting the application, you can choose the difficulty level you want to challenge on the main interface - the options for the number of images include 16, 25, 36, or 49 images. Each level has a unique set of images, and your goal is to find and click on the images prompted on the screen before the countdown ends.
+But don't worry, the countdown for each round is particularly crucial: you only have one chance to click on the correct image. Choose wisely and act quickly! If you succeed, the countdown will reset and you can go find the next round. Every successful click will bring points and lead you to new and higher challenges.
+![Simulator Screenshot - iPhone 8 Plus - 2024-05-02 at 10 08 28](https://github.com/weqrewqre/ZIOPTOBOX/assets/157354431/ba08da94-1829-407b-8ffe-2d5db1f83886)
